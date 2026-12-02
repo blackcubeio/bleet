@@ -15,7 +15,7 @@
 | Enums | `Enums\DialogType` (`Modal`, `Drawer`), `DialogAction` (`Keep`, `Close`, `RefreshAndClose`), `AjaxifyAction`, `AjaxifyTriggerMode`, `UiColor`, `UiIcon`, `UiLevel` |
 | Helper | `Helper\AureliaCommunication`: the arrays a handler answers to the Aurelia side — `toast()`, `ajaxify()`, `dialog()`, `dialogContent()` (`src/Helper/AureliaCommunication.php:35-87`) |
 | Views | `src/Widgets/Views/*.php` (breadcrumb, dialog-frame-drawer, dialog-frame-modal, drawer, dropdown, footer, h1, header, modal, pager, profile, sidebar, step, tabs, toaster, upload), rendered by `RenderViewTrait::renderView()` (`src/Widgets/RenderViewTrait.php:32`) |
-| Requires | PHP ^8.2, `blackcube/html` ^1.0, `blackcube/bridge-form` ^1.0, `blackcube/bridge-form-model` ^1.0, `blackcube/icons` ^1.0, `yiisoft/widget` ^2.2, `yiisoft/form-model` ^1.1, `yiisoft/data` ^2.0, `yiisoft/data-response` ^2.2, `yiisoft/router` ^4.0, `yiisoft/http` ^1.3, `yiisoft/json` ^1.1, `yiisoft/aliases` ^3.1, `psr/http-message` ^2.0; suggests `blackcube/resumable` (the server side of `Upload`) |
+| Requires | PHP ^8.2, `blackcube/html` ^1.0, `blackcube/bridge-form` ^1.0, `blackcube/bridge-form-model` ^1.0, `blackcube/icons` ^1.0, `yiisoft/widget` ^2.2, `yiisoft/form-model` ^1.1, `yiisoft/data` ^2.0, `yiisoft/data-response` ^2.2, `yiisoft/router` ^4.0, `yiisoft/http` ^1.4, `yiisoft/json` ^1.1, `yiisoft/aliases` ^3.1, `psr/http-message` ^2.0; suggests `blackcube/resumable` (the server side of `Upload`) |
 | JS | `@blackcube/aurelia-kit`: the custom elements and attributes the PHP side posts (`README.md`, "Aurelia 2 Components") |
 | Yii config | none: no DI, no config-plugin (`docs/installation.md`) |
 | License | BSD-3-Clause |
