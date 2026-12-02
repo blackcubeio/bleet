@@ -24,7 +24,7 @@ npm install @blackcube/aurelia-kit
 - `yiisoft/data ^2.0`
 - `yiisoft/data-response ^2.2`
 - `yiisoft/form-model ^1.1`
-- `yiisoft/http ^1.3`
+- `yiisoft/http ^1.4`
 - `yiisoft/json ^1.1`
 - `yiisoft/router ^4.0`
 - `yiisoft/widget ^2.2`
