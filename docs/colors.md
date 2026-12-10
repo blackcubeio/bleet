@@ -59,7 +59,7 @@ In error, the input moves into a grid (`grid grid-cols-1`) and carries
 
 Sizes follow the *Buttons* block of Tailwind Plus: `xs` is
 `px-2 py-1 text-xs`, `sm` is `px-2 py-1 text-sm`, `md` is
-`px-2.5 py-1.5 text-sm`, `lg` is `px-3 py-2 text-sm`, `xl` is
+`px-3 py-1.5 text-sm/6`, `lg` is `px-3 py-2 text-sm`, `xl` is
 `px-3.5 py-2.5 text-sm`.
 
 ## Button group

@@ -19,7 +19,7 @@ npm install @blackcube/aurelia-kit
 
 ## Requirements
 
-- Yii (view, widget, router, form-model)
+- Yii (widget, router, form-model)
 - [blackcube/html](https://github.com/blackcubeio/html) — the tags, extensible
 - [blackcube/bridge-form](https://github.com/blackcubeio/bridge-form) — the form fields, without styling
 - [blackcube/icons](https://github.com/blackcubeio/icons) — Heroicons and the SVG renderer
@@ -231,18 +231,16 @@ Interactive components live in `@blackcube/aurelia-kit`. They are driven by the 
 | Component | Element | Description |
 |-----------|---------|-------------|
 | Ajaxify | `<bleet-ajaxify>` | AJAX content zone |
-| Drawer | `<bleet-drawer>` | Side panel |
-| Modal | `<bleet-modal>` | Centered dialog |
-| Toaster | `<bleet-toaster>` | Toast container |
-| Toast | `<bleet-toast>` | Toast notification |
+| Modal / Drawer | `<bleet-dialog>` | Centered dialog or side panel |
 
 ### Custom attributes
 
 | Attribute | Description |
 |-----------|-------------|
 | `bleet-ajaxify-trigger` | Triggers AJAX load |
-| `bleet-drawer-trigger` | Opens a drawer |
-| `bleet-modal-trigger` | Opens a modal |
+| `bleet-modal-trigger` | Opens a modal or a drawer |
+| `bleet-toaster` | Toast container |
+| `bleet-toast` | Toast notification |
 | `bleet-toaster-trigger` | Triggers a toast |
 | `bleet-alert` | Alert behavior |
 | `bleet-badge` | Badge behavior |
@@ -278,7 +276,7 @@ Modals, drawers, toasts, uploads, rich text — all need the Aurelia 2 companion
 
 **Tight coupling with Yii.**
 
-Widgets use `FormModelInterface`, `UrlGeneratorInterface`, `Html` from Yii. This is not framework-agnostic.
+Widgets use `FormModelInterface`, `UrlGeneratorInterface` from Yii and `Blackcube\Html\Html` from `blackcube/html`. This is not framework-agnostic.
 
 ## License
 

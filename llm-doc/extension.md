@@ -121,6 +121,6 @@ class Bleet extends BlackcubeBleet
 ## 6. What does not extend
 
 - Nothing is `final`.
-- `private` state everywhere — tags, fields, components: the public and `protected` surface is the contract.
+- Mixed state: `protected` for the colour and size (`src/Widgets/AbstractWidget.php:28-29`, `src/Traits/BleetColorSizeTrait.php:25-26`) and the own state of the fields (`src/Field/Input.php:35-36`), `private` for the own state of tags and components such as `A` and `H1` (`src/Tag/A.php:37-42`, `src/Widgets/H1.php:40-43`): the public and `protected` surface is the contract.
 - `BleetAureliaTrait::$overlayRendered` is `private static` (`src/Traits/BleetAureliaTrait.php:26`): `resetOverlay()` is the only way back (`:72`), for tests.
 - The custom attribute and element names (`bleet-modal-trigger`, `bleet-dropdown`, `bleet-quilljs`…) are the contract with `@blackcube/aurelia-kit`: renaming one on the PHP side breaks the JS side.

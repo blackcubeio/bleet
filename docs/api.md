@@ -100,11 +100,11 @@ Bleet::button('Save')->primary()->sm()->render();
 
 ### Aurelia attribute helpers
 
-Static methods on `Bleet` that return attribute arrays for Aurelia 2 custom attributes:
+Static methods on `Bleet` for Aurelia 2 custom attributes: `overlay()` returns the rendered HTML, the others return attribute arrays:
 
 | Method | Description |
 |--------|-------------|
-| `Bleet::overlay()` | Backdrop for modals/drawers (once per page) |
+| `Bleet::overlay(array $options = []): string` | Rendered `<div bleet-overlay hidden>` backdrop for modals/drawers (once per page, a second call throws `RuntimeException`) |
 | `Bleet::tabs()` | Tab switching |
 | `Bleet::pager()` | Pagination behavior |
 | `Bleet::burger()` | Burger menu toggle |
@@ -140,7 +140,7 @@ Base class for all Bleet widgets. Extends `Yiisoft\Widget\Widget`.
 
 ## HTML attributes
 
-All widgets extending `AbstractWidget` use `BleetAttributesTrait` for homogeneous HTML attribute management. The API mirrors `Blackcube\Html\Tag\Base\Tag`.
+The widgets extending `AbstractWidget`, except `Pager`, `ActivityItem`, `Step`, `Profile` and `DialogFrame`, use `BleetAttributesTrait` for homogeneous HTML attribute management. The API mirrors `Blackcube\Html\Tag\Base\Tag`. The tags (`Bleet::abbr()`, `Bleet::a()`…) carry that `Tag` API itself, and the fields and buttons (`Bleet::input()`, `Bleet::submitButton()`…) the same methods through `Blackcube\BridgeForm\Traits\AttributesTrait`: the calls below read the same on the three families.
 
 ### Element attributes (`BleetAttributesTrait`)
 
@@ -169,11 +169,11 @@ Bleet::submitButton('Save')
     ->render();
 ```
 
-User-defined attributes override widget defaults. For example, `->attribute('title', 'Custom')` on an `Abbr` widget overrides the constructor title. CSS classes always accumulate (user classes + component classes).
+User-defined attributes override widget defaults. For example, `->attribute('title', 'Custom')` on the `Abbr` tag overrides the title set by `Bleet::abbr()` through `title()`. `addClass()` adds to the component classes; `class()` replaces them, the component classes included.
 
-### Wrapper attributes (`BleetWrapperAttributesTrait`)
+### Wrapper attributes
 
-Form widgets with wrapper elements (Input in icon/floating mode, Textarea in floating mode, Select, Toggle) also expose wrapper-level attributes with the same API prefixed `wrapper`:
+Form widgets with wrapper elements (Input in icon/floating mode, Textarea in floating mode, Select, Toggle) also expose wrapper-level attributes with the same API prefixed `wrapper`, from `Blackcube\BridgeForm\Traits\WrapperAttributesTrait` (`blackcube/bridge-form`). `BleetWrapperAttributesTrait` exists with the same API but is used by no class of the package (available for an application class):
 
 | Method | Target |
 |--------|--------|
@@ -230,7 +230,7 @@ HTML attribute management for the main element. See [HTML attributes](#html-attr
 
 ### BleetWrapperAttributesTrait
 
-HTML attribute management for wrapper elements on form widgets. See [Wrapper attributes](#wrapper-attributes-bleetwrapperattributestrait) for the full method list.
+HTML attribute management for a wrapper element, used by no class of the package (available for an application class). See [Wrapper attributes](#wrapper-attributes) for the full method list.
 
 ### BleetFieldTrait
 
@@ -287,7 +287,7 @@ Builds response data arrays for Aurelia frontend communication (toasts, ajaxify,
 | Method | Description |
 |--------|-------------|
 | `toast($title, $content, $level, $duration)` | Toast notification data: its `UiLevel` and the icon of that level |
-| `ajaxify($id, $url, $action)` | Ajaxify refresh data |
+| `ajaxify(string $id, ?string $url = null, AjaxifyAction $action = AjaxifyAction::Refresh, ?string $method = null)` | Ajaxify refresh data |
 | `dialog($action)` | Dialog action data (keep/close/refreshAndClose) |
 | `dialogContent($content)` | Dialog content data: the whole HTML of the dialog |
 
