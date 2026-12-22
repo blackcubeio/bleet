@@ -11,8 +11,8 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Helper;
 
 use Blackcube\Bleet\Enums\AjaxifyAction;
-use Blackcube\Bleet\Enums\DialogAction;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\DialogResponseAction;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 
 /**
@@ -36,16 +36,16 @@ class AureliaCommunication
     {
         switch ($level) {
             case UiLevel::Success:
-                $icon = UiIcon::Success;
+                $icon = UiToastIcon::Success;
                 break;
             case UiLevel::Warning:
-                $icon = UiIcon::Warning;
+                $icon = UiToastIcon::Warning;
                 break;
             case UiLevel::Danger:
-                $icon = UiIcon::Danger;
+                $icon = UiToastIcon::Danger;
                 break;
             default:
-                $icon = UiIcon::Info;
+                $icon = UiToastIcon::Info;
                 break;
         }
         return [
@@ -74,7 +74,7 @@ class AureliaCommunication
         ];
     }
 
-    public static function dialog(DialogAction $action = DialogAction::Close): array
+    public static function dialog(DialogResponseAction $action = DialogResponseAction::Close): array
     {
         return [
             self::ACTION => $action->value,

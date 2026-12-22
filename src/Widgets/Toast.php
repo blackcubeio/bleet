@@ -11,7 +11,7 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Widgets;
 
 use Blackcube\Html\Aurelia;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 use Blackcube\Bleet\Traits\BleetAttributesTrait;
 use Blackcube\Bleet\Traits\BleetExportableTrait;
@@ -121,10 +121,10 @@ class Toast extends AbstractWidget
     /**
      * Definit l'icone manuellement (override auto-selection)
      */
-    public function icon(UiIcon|string $icon): self
+    public function icon(UiToastIcon|string $icon): self
     {
         $new = clone $this;
-        $new->icon = $icon instanceof UiIcon ? $icon->value : $icon;
+        $new->icon = $icon instanceof UiToastIcon ? $icon->value : $icon;
         return $new;
     }
 
@@ -136,16 +136,16 @@ class Toast extends AbstractWidget
     {
         switch ($this->level) {
             case UiLevel::Success:
-                $levelIcon = UiIcon::Success;
+                $levelIcon = UiToastIcon::Success;
                 break;
             case UiLevel::Warning:
-                $levelIcon = UiIcon::Warning;
+                $levelIcon = UiToastIcon::Warning;
                 break;
             case UiLevel::Danger:
-                $levelIcon = UiIcon::Danger;
+                $levelIcon = UiToastIcon::Danger;
                 break;
             default:
-                $levelIcon = UiIcon::Info;
+                $levelIcon = UiToastIcon::Info;
                 break;
         }
         $data = [

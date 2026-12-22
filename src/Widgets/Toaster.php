@@ -11,7 +11,7 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Widgets;
 
 use Blackcube\Bleet\Bleet;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 use Blackcube\Bleet\Traits\BleetAttributesTrait;
 use Blackcube\Bleet\Traits\BleetColorTrait;
@@ -108,7 +108,7 @@ class Toaster extends AbstractWidget
         }
 
         $icons = [];
-        foreach (UiIcon::cases() as $icon) {
+        foreach (UiToastIcon::cases() as $icon) {
             $icons[] = $icon->value;
         }
 
