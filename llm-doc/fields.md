@@ -16,9 +16,9 @@ The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`)
 
 | Factory | Field | Base (`Blackcube\BridgeForm\Field`) | Bleet adds |
 |---|---|---|---|
-| `input($model, $property)` | `Field\Input` | `Input` | `icon($name\|Svg)` (right), `iconLeft()`, `showable()` (the password eye, `blak-password`, `:194-282`); the error look with the `exclamation-circle` icon (`:147-158`); the floating label classes (`:496-567`); `prepareClasses()` = `block w-full rounded-md bg-white px-3 py-1.5 text-base sm:text-sm/6 outline-1 -outline-offset-1 focus:outline-2 focus:-outline-offset-2` + `inputColorClasses()` (`src/Field/Input.php:473-490`) |
+| `input($model, $property)` | `Field\Input` | `Input` | `icon($name\|Svg)` (right), `iconLeft()`, `showable()` (the password eye, `blak-password`, `src/Field/Input.php:194-282`); the error look with the `exclamation-circle` icon (`:147-158`); the floating label classes (`:496-567`); `prepareClasses()` = `block w-full rounded-md bg-white px-3 py-1.5 text-base sm:text-sm/6 outline-1 -outline-offset-1 focus:outline-2 focus:-outline-offset-2` + `inputColorClasses()` (`src/Field/Input.php:473-490`) |
 | `textarea()` | `Field\Textarea` | `Textarea` | the same classes on the textarea |
-| `select()` | `Field\Select` | `Select` | always the dropdown (`blak-dropdown`, view `dropdown.php`): `searchable()`, `multiple()`, `withTags()` (`CHANGELOG.md`, `README.md:160`) |
+| `select()` | `Field\Select` | `Select` | always the dropdown (`blak-dropdown`, view `dropdown.php`): `searchable()`, `multiple()`, `withTags()` (`src/Field/Select.php:46-71`) |
 | `checkbox()`, `radio()` | `Field\Checkbox`, `Field\Radio` | `Checkbox`, `Radio` | the coloured control |
 | `checkboxList()`, `radioList()` | `Field\CheckboxList`, `Field\RadioList` | `CheckboxList`, `RadioList` | `space-y-2` between the items |
 | `toggle()`, `toggleList()` | `Field\Toggle`, `Field\ToggleList` | `Toggle`, `ToggleList` | the switch look |
@@ -30,10 +30,10 @@ The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`)
 
 `Field\AbstractButton` extends `BridgeForm\Field\AbstractButton` (`src/Field/AbstractButton.php:30`); `Button`, `SubmitButton`, `ResetButton` only set `getType()` (`src/Field/Button.php:22-25`). The facade: `Bleet::button($content, $model, $property)` → `Button::widget()->text($content)`, the `name` from `FormModelInputData` when a model is given (`src/Bleet.php:143-152`); `submitButton()` (`:157`), `resetButton()` (`:171`) alike.
 
-- Colour `primary`, size `md` (`:34-35`); `text()`, `outline()`, `ghost()`, `inverse()`, `icon($name, $type)`, `badge($count)`, `disabled()`… come from bridge-form.
+- Colour `primary`, size `md` (`src/Field/AbstractButton.php:34-35`); `text()`, `outline()`, `ghost()`, `inverse()`, `icon($name, $type)`, `badge($count)`, `disabled()`… come from bridge-form.
 - `prepareClasses()` (`:121-182`): `inline-flex items-center gap-2` when icon and text; the base set per mode — filled (`font-semibold text-white shadow-xs`), outline (padding only), ghost (`font-semibold border`), inverse (`font-semibold shadow-xs`, `bg-white/90`) — then `getColorClasses()` (`:187-379`) and `getSizeClasses()` (`:381-422`): `md` is `px-3 py-1.5 text-sm/6`, the height of a field; outline sizes are `p-1`…`p-3`. `roundedClass()` is `rounded-sm` for `xs` / `sm`, `rounded-md` above (`:430-436`).
 - The icon renders before the text (`renderBeforeText()`, `:470-485`, `size-6`, `size-4` in outline), the badge after it (`renderAfterText()`, `:490-501`).
-- `Field\ButtonGroup` (`src/Field/ButtonGroup.php`) styles its children: `itemClasses()` gives each button the ring, the corners and the overlap of the group (`:38-68`), `renderButton()` sets them with `class()` — the own classes of the button are replaced, its colour stays through `getTextColorClass($button->getColor())` (`:102-113`, `:128-137`). Usage: `Bleet::buttonGroup()->addButton(Bleet::button()->icon('pencil')->info())->addButton(Bleet::button()->icon('trash')->danger())` (`src/Bleet.php:183-194`).
+- `Field\ButtonGroup` (`src/Field/ButtonGroup.php`) styles its children: `itemClasses()` gives each button the ring, the corners and the overlap of the group (`:39-69`), `renderButton()` sets them with `class()` — the own classes of the button are replaced, its colour stays through `getTextColorClass($button->getColor())` (`:103-114`, `:129-138`). Usage: `Bleet::buttonGroup()->addButton(Bleet::button()->icon('pencil')->info())->addButton(Bleet::button()->icon('trash')->danger())` (`src/Bleet.php:183-194`).
 
 `Widgets\Button` is another button: a plain component (`AbstractWidget` + `BleetAttributesTrait`, `src/Widgets/Button.php:30`), no form model, the same looks and `renderAsMenuItem()`; `Bleet::button()` returns the field one.
 

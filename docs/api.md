@@ -13,7 +13,7 @@ Static factory for all widgets. Every widget is created through `Bleet::method()
 Every widget extending `AbstractWidget` exposes both color and size shortcuts:
 
 ```php
-Bleet::button('Save')->primary()->sm()->render();
+Bleet::badge('New')->success()->sm()->render();
 ```
 
 ### Widget catalog
@@ -217,7 +217,7 @@ interface WidgetInterface
 |------|--------|-------------|
 | `UiColor` | `Primary`, `Secondary`, `Success`, `Danger`, `Warning`, `Info`, `Accent` | UI color palette |
 | `UiLevel` | `Info`, `Success`, `Warning`, `Danger` | Level of a toast (the `UiLevel` of `@blackcube/aurelia-kit`): the Toaster template it is rendered with, and its icon |
-| `UiToastIcon` | `Info`, `Success`, `Warning`, `Danger` | Heroicon of a toast (the `UiToastIcon` of `@blackcube/aurelia-kit`): `Toast::icon()`, the Toaster templates |
+| `UiToastIcon` | `Info`, `Success`, `Warning`, `Danger` | Heroicon of a toast (the `UiToastIcon` of `@blackcube/aurelia-kit`): `Toast::icon()`, `AureliaCommunication::toast()`, the Toaster templates |
 | `UiIcon` | `Info`, `Success`, `Warning`, `Danger` | Heroicon of a dialog frame (the `UiIcon` of `@blackcube/aurelia-kit`) |
 | `AjaxifyAction` | `Refresh`, `Run` | Secondary ajaxify action |
 | `DialogResponseAction` | `Keep`, `Close`, `RefreshAndClose` | Primary action of a dialog response (the `DialogResponseAction` of `@blackcube/aurelia-kit`) |

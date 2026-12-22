@@ -17,7 +17,7 @@ The Aurelia 2 companion package:
 npm install @blackcube/aurelia-kit
 ```
 
-The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-kit` 1.0 and of its bridges
+The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-kit` 2.0 and of its bridges
 (`@blackcube/aurelia-bridge-quill`, `-jsoneditor`, `-prismjs`, `-resumablejs`), registered by the application.
 
 ## Requirements
@@ -287,7 +287,7 @@ Widgets use `FormModelInterface`, `UrlGeneratorInterface`, `Html` from Yii. This
 
 BSD-3-Clause. See [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2026 Blackcube — Philippe Gaultier.
+Copyright (c) 2027 Blackcube — Philippe Gaultier.
 
 ## Author
 
