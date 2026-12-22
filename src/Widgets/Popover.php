@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -17,15 +17,15 @@ use Blackcube\Html\Html;
 /**
  * Popover widget - tooltip shown next to its trigger
  *
- * Renders the hidden bleet-popover tooltip; the element that shows it carries the attributes of
- * trigger() (bleet-popover-trigger with the same id).
+ * Renders the hidden blak-popover tooltip; the element that shows it carries the attributes of
+ * trigger() (blak-popover-trigger with the same id).
  *
  * Usage:
  *   $popover = Bleet::popover('Slug / Sitemap')->id('content-popover-slug-sitemap');
  *   Bleet::button()->icon('link')->attributes($popover->trigger())->render();
  *   echo $popover->render();
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -57,7 +57,7 @@ class Popover extends AbstractWidget
      */
     public function trigger(): array
     {
-        return ['bleet-popover-trigger' => Aurelia::attributesCustomAttribute([
+        return ['blak-popover-trigger' => Aurelia::attributesCustomAttribute([
             'id' => $this->id,
         ])];
     }
@@ -65,7 +65,7 @@ class Popover extends AbstractWidget
     public function render(): string
     {
         $attributes = $this->prepareTagAttributes([
-            'bleet-popover' => $this->id,
+            'blak-popover' => $this->id,
             'data-popover-show' => 'block',
             'data-popover-hide' => 'hidden',
         ], $this->prepareClasses());

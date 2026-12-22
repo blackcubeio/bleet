@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -11,7 +11,7 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Widgets;
 
 use Blackcube\Html\Aurelia;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 use Blackcube\Bleet\Traits\BleetAttributesTrait;
 use Blackcube\Bleet\Traits\BleetExportableTrait;
@@ -36,7 +36,7 @@ use Blackcube\Html\Html;
  * - warning -> exclamation-triangle
  * - info -> information-circle
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -121,10 +121,10 @@ class Toast extends AbstractWidget
     /**
      * Definit l'icone manuellement (override auto-selection)
      */
-    public function icon(UiIcon|string $icon): self
+    public function icon(UiToastIcon|string $icon): self
     {
         $new = clone $this;
-        $new->icon = $icon instanceof UiIcon ? $icon->value : $icon;
+        $new->icon = $icon instanceof UiToastIcon ? $icon->value : $icon;
         return $new;
     }
 
@@ -136,16 +136,16 @@ class Toast extends AbstractWidget
     {
         switch ($this->level) {
             case UiLevel::Success:
-                $levelIcon = UiIcon::Success;
+                $levelIcon = UiToastIcon::Success;
                 break;
             case UiLevel::Warning:
-                $levelIcon = UiIcon::Warning;
+                $levelIcon = UiToastIcon::Warning;
                 break;
             case UiLevel::Danger:
-                $levelIcon = UiIcon::Danger;
+                $levelIcon = UiToastIcon::Danger;
                 break;
             default:
-                $levelIcon = UiIcon::Info;
+                $levelIcon = UiToastIcon::Info;
                 break;
         }
         $data = [
@@ -173,17 +173,17 @@ class Toast extends AbstractWidget
      */
     public function trigger(): array
     {
-        return ['bleet-toaster-trigger' => Aurelia::attributesCustomAttribute($this->asArray())];
+        return ['blak-toaster-trigger' => Aurelia::attributesCustomAttribute($this->asArray())];
     }
 
     /**
-     * Render invisible element (the bleet-toast attribute publishes the toast on page load)
+     * Render invisible element (the blak-toast attribute publishes the toast on page load)
      */
     public function render(): string
     {
         return Html::tag('div', '', $this->prepareTagAttributes([
             'hidden' => true,
-            'bleet-toast' => Aurelia::attributesCustomAttribute($this->asArray()),
+            'blak-toast' => Aurelia::attributesCustomAttribute($this->asArray()),
         ]))->render();
     }
 

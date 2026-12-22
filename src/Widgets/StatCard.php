@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -29,7 +29,7 @@ use Blackcube\Html\Html;
  *   Bleet::statCard('Visiteurs', '12,458')->icon('users')->trend('+12.5%', 'vs mois dernier')->render()
  *   Bleet::statCard('Commandes', '284')->icon('shopping-bag')->trend('-3.2%', 'vs mois dernier')->trendDown()->render()
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */

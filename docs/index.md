@@ -6,3 +6,4 @@ UIKit for Yii — PHP widgets + Aurelia 2 components.
 
 - [Installation](installation.md)
 - [API](api.md)
+- [Field and button colors](colors.md)

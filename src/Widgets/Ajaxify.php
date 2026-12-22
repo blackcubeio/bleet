@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -30,7 +30,7 @@ use Blackcube\Html\Html;
  *   ... content ...
  *   Bleet::ajaxify()->close()
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -161,7 +161,7 @@ class Ajaxify
             $value = Aurelia::attributesCustomAttribute($options);
         }
 
-        return ['bleet-ajaxify-trigger' => $value];
+        return ['blak-ajaxify-trigger' => $value];
     }
 
     /**
@@ -177,7 +177,7 @@ class Ajaxify
             $attributes['url'] = $this->url;
         }
 
-        return Html::openTag('bleet-ajaxify', $attributes);
+        return Html::openTag('blak-ajaxify', $attributes);
     }
 
     /**
@@ -185,6 +185,6 @@ class Ajaxify
      */
     public function close(): string
     {
-        return Html::closeTag('bleet-ajaxify');
+        return Html::closeTag('blak-ajaxify');
     }
 }

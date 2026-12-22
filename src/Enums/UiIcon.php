@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -11,10 +11,10 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Enums;
 
 /**
- * UI icons - values are Heroicons names (the icon templates of the Toaster widget)
- * Short names matching the colors (Info, Success, Warning, Danger)
+ * Icon of a dialog, the UiIcon of @blackcube/aurelia-kit: values are Heroicons names, one per level (Info,
+ * Success, Warning, Danger); a toast takes a UiToastIcon
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */

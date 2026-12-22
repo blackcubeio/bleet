@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -28,7 +28,7 @@ use Yiisoft\Router\UrlGeneratorInterface;
  *       ->primary()
  *       ->render();
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -266,7 +266,7 @@ class Pager extends AbstractWidget
         [$beginPage, $endPage] = $this->getPageRange();
 
         $containerAttributes = $this->containerAttributes;
-        $containerAttributes['bleet-pager'] = true;
+        $containerAttributes['blak-pager'] = true;
         $existingClass = $containerAttributes['class'] ?? '';
         $containerAttributes['class'] = trim('flex flex-col sm:flex-row items-center justify-between gap-4 ' . $existingClass);
 
@@ -392,7 +392,7 @@ class Pager extends AbstractWidget
 
     /**
      * The mobile page chooser, a Bleet dropdown whose native select carries
-     * [data-pager=select] for the bleet-pager attribute.
+     * [data-pager=select] for the blak-pager attribute.
      *
      * @param array<int, array{number: int, url: string, active: bool}> $pages
      */

@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -92,7 +92,7 @@ use Yiisoft\FormModel\FormModelInterface;
 /**
  * Bleet
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -316,7 +316,7 @@ class Bleet
     }
 
     /**
-     * Creates an Upload (drop zone driven by the bleet-upload attribute of an upload bridge)
+     * Creates an Upload (drop zone driven by the blak-upload attribute of an upload bridge)
      *
      * The endpoints are the routes of the upload server package (blackcube/resumable);
      * the texts come from the application.
@@ -346,7 +346,7 @@ class Bleet
     }
 
     /**
-     * Creates a JsonEditor (JSON field edited by the bleet-jsoneditor attribute of the jsoneditor bridge)
+     * Creates a JsonEditor (JSON field edited by the blak-jsoneditor attribute of the jsoneditor bridge)
      *
      * Usage:
      *   Bleet::jsonEditor($model, 'schema')->language('fr')->render()

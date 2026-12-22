@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -11,14 +11,14 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Helper;
 
 use Blackcube\Bleet\Enums\AjaxifyAction;
-use Blackcube\Bleet\Enums\DialogAction;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\DialogResponseAction;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 
 /**
  * Class to build communication data for Aurelia frontend.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -30,22 +30,22 @@ class AureliaCommunication
     public const DIALOG = 'dialog';
 
     /**
-     * A toast of the bleet-toaster: its level picks the template the Toaster widget renders for it, and its icon.
+     * A toast of the blak-toaster: its level picks the template the Toaster widget renders for it, and its icon.
      */
     public static function toast(string $title = '', string $content = '', UiLevel $level = UiLevel::Info, int $duration = 5000): array
     {
         switch ($level) {
             case UiLevel::Success:
-                $icon = UiIcon::Success;
+                $icon = UiToastIcon::Success;
                 break;
             case UiLevel::Warning:
-                $icon = UiIcon::Warning;
+                $icon = UiToastIcon::Warning;
                 break;
             case UiLevel::Danger:
-                $icon = UiIcon::Danger;
+                $icon = UiToastIcon::Danger;
                 break;
             default:
-                $icon = UiIcon::Info;
+                $icon = UiToastIcon::Info;
                 break;
         }
         return [
@@ -74,7 +74,7 @@ class AureliaCommunication
         ];
     }
 
-    public static function dialog(DialogAction $action = DialogAction::Close): array
+    public static function dialog(DialogResponseAction $action = DialogResponseAction::Close): array
     {
         return [
             self::ACTION => $action->value,
@@ -82,7 +82,7 @@ class AureliaCommunication
     }
 
     /**
-     * Response of a bleet-dialog (modal, drawer): $content is the whole HTML of the dialog.
+     * Response of a blak-dialog (modal, drawer): $content is the whole HTML of the dialog.
      */
     public static function dialogContent(string $content): array
     {

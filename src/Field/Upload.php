@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -26,7 +26,7 @@ use Blackcube\Html\Aurelia;
  * The endpoints come from the application (the routes of the upload server package,
  * blackcube/resumable for instance), and so do all the texts.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -190,7 +190,7 @@ class Upload extends BaseUpload
 
         $containerAttributes = [
             'class' => implode(' ', $this->prepareClasses()),
-            'bleet-upload' => Aurelia::attributesCustomAttribute($this->buildAureliaOptions($id)),
+            'blak-upload' => Aurelia::attributesCustomAttribute($this->buildAureliaOptions($id)),
         ];
         if ($id !== null) {
             $containerAttributes['id'] = $id . '-container';
@@ -229,7 +229,7 @@ class Upload extends BaseUpload
     }
 
     /**
-     * Builds the options for the bleet-upload Aurelia attribute; the id of the field is the one a
+     * Builds the options for the blak-upload Aurelia attribute; the id of the field is the one a
      * UploadAction.Reset targets
      * @return array<string, mixed>
      */

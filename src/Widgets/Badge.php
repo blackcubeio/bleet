@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -33,7 +33,7 @@ use Blackcube\Html\Html;
  *   Bleet::badge('Tag')->removable()->render()
  *   Bleet::badge('Pill')->pill()->danger()->render()
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -139,7 +139,7 @@ class Badge extends AbstractWidget
         $attributes = $this->prepareTagAttributes([], $this->prepareClasses());
 
         if ($this->removable === true) {
-            $attributes = array_merge($attributes, ['bleet-badge' => $attributes['id'] ?? '']);
+            $attributes = array_merge($attributes, ['blak-badge' => $attributes['id'] ?? '']);
         }
 
         return Html::tag('span', $innerHtml, $attributes)->encode(false)->render();

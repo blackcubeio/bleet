@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -17,16 +17,16 @@ use Blackcube\Html\Html;
 use Yiisoft\Json\Json;
 
 /**
- * JsonEditor widget - JSON field edited by the bleet-jsoneditor attribute of the jsoneditor bridge
+ * JsonEditor widget - JSON field edited by the blak-jsoneditor attribute of the jsoneditor bridge
  *
- * Renders the wrapper carrying bleet-jsoneditor, the hidden input holding the JSON (posted with the
+ * Renders the wrapper carrying blak-jsoneditor, the hidden input holding the JSON (posted with the
  * form, data-jsoneditor="value") and the div that becomes the editor (data-jsoneditor="editor"). The
  * JSONEditor styles come from the application, which targets a class of the wrapper (addClass()).
  *
  * Usage:
  *   Bleet::jsonEditor($model, 'schema')->language('fr')->addClass('dboard-schema-editor')->render()
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -96,7 +96,7 @@ class JsonEditor extends AbstractWidget
         $jsonValue = $this->jsonValue ?? $inputData?->getValue() ?? '{}';
 
         $editorAttributes = $this->prepareTagAttributes([
-            'bleet-jsoneditor.bind' => Json::encode([
+            'blak-jsoneditor.bind' => Json::encode([
                 'language' => $this->language,
             ]),
         ], $this->prepareClasses());

@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -26,7 +26,7 @@ use Blackcube\Html\Html;
  *   // Shell (once in layout)
  *   Bleet::drawer()->render()
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -96,11 +96,11 @@ class Drawer extends AbstractWidget
         if ($url !== null) {
             $options['url'] = $url;
         }
-        return ['bleet-modal-trigger' => Aurelia::attributesCustomAttribute($options)];
+        return ['blak-dialog-trigger' => Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
-     * Renders the bleet-dialog of this drawer (once per drawer id), with its loader slot.
+     * Renders the blak-dialog of this drawer (once per drawer id), with its loader slot.
      * The content comes from the server response, the whole HTML of the side panel.
      * The classes (widget ones, class(), addClass(), removeClass()) go to the <dialog>, not to its host.
      */

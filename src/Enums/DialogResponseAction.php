@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -11,13 +11,13 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Enums;
 
 /**
- * Actions primaires dialog (mutuellement exclusives)
+ * Primary actions of a dialog response (mutually exclusive), the DialogResponseAction of @blackcube/aurelia-kit
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
-enum DialogAction: string
+enum DialogResponseAction: string
 {
     case Keep = 'keep';
     case Close = 'close';

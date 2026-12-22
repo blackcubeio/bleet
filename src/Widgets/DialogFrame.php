@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -21,14 +21,14 @@ use Blackcube\Bleet\Traits\BleetColorTrait;
  * The header (title and close button [data-dialog=close], in the color of the widget; for a modal, the
  * icon of that color) and the content, laid out as a centered card (DialogType::Modal, Bleet::modal())
  * or a side panel (DialogType::Drawer, Bleet::drawer()). It is the content that
- * AureliaCommunication::dialogContent() sends to the bleet-dialog.
+ * AureliaCommunication::dialogContent() sends to the blak-dialog.
  *
  * Usage:
  *   AureliaCommunication::dialogContent(
  *       Bleet::dialogFrame(DialogType::Modal)->title('Deletion')->danger()->content($content)->render()
  *   )
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */

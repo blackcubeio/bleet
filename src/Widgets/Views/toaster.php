@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 /**
  * Fixed container at top right for all toasts.
- * The bleet-toaster attribute clones the toast template of the requested level
+ * The blak-toaster attribute clones the toast template of the requested level
  * and the icon template of the requested icon.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  *

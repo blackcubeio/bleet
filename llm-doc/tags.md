@@ -52,7 +52,7 @@ Button and ghost paddings: `xs` `px-2 py-1 text-xs`, `sm` `px-3 py-2 text-sm`, `
 ## 4. Lists
 
 - `Bleet::ul($items)` / `ol($items)` accept, per item, a string, a `[text, options]` array or a `Blackcube\Html\Tag\Li` (`src/Bleet.php:436-467`); the options are `solid`, `outline`, `mini`, `micro` (the icon name for that style) and `color`. `Bleet::ul()->addItem(Bleet::listItem('x')->solid('check-circle'))` is the explicit form.
-- A `Li` without its own colour takes the colour of its list at render (`BleetListTrait::generateContent()`, `:53-65`); one built with `color` keeps it. `Li::hasColor()` tells (`src/Tag/Li.php:96-99`).
+- A `Li` without its own colour takes the colour of its list at render (`BleetListTrait::generateContent()`, `src/Traits/BleetListTrait.php:53-65`); one built with `color` keeps it. `Li::hasColor()` tells (`src/Tag/Li.php:96-99`).
 - With at least one icon item the list drops its marker: `space-y-3` instead of `list-disc list-inside space-y-2` (`BleetListTrait.php:72-82`); an icon item is `flex gap-3`, the icon `size-5 shrink-0 text-{color}-700` (`size-4` for `micro`), the text in a `<span>` (`src/Tag/Li.php:109-134`).
 - Measured (`tests/Model/TagCest.php::listHandsItsColorToItsItems`): `Bleet::ul(['one', ['two', ['solid' => 'check-circle']], ['three', ['micro' => 'x-mark', 'color' => 'danger']]])->success()->sm()` → `<ul class="space-y-3 text-sm text-success-700">`, `<li>one</li>`, the icon of "two" `text-success-700`, the icon of "three" `text-danger-700`; `Bleet::ol(['a'])` → `<ol class="list-decimal list-inside space-y-2 text-base text-secondary-700">`.
 - `items()` is typed `Blackcube\Html\Tag\Li` (`src/Traits/BleetListTrait.php:35`): a `Yiisoft\Html\Tag\Li` is refused.

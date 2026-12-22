@@ -13,7 +13,7 @@ Static factory for all widgets. Every widget is created through `Bleet::method()
 Every widget extending `AbstractWidget` exposes both color and size shortcuts:
 
 ```php
-Bleet::button('Save')->primary()->sm()->render();
+Bleet::badge('New')->success()->sm()->render();
 ```
 
 ### Widget catalog
@@ -41,7 +41,7 @@ Bleet::button('Save')->primary()->sm()->render();
 | `Bleet::radioList()` | RadioList | Radio group |
 | `Bleet::toggle()` | Toggle | Toggle switch |
 | `Bleet::upload()` | Upload | File upload (Resumable.js) |
-| `Bleet::jsonEditor()` | JsonEditor | JSON field edited with JSONEditor (`bleet-jsoneditor`): `language()`, `disabled()`; the application styles target a class of the wrapper (`addClass()`) |
+| `Bleet::jsonEditor()` | JsonEditor | JSON field edited with JSONEditor (`blak-jsoneditor`): `language()`, `disabled()`; the application styles target a class of the wrapper (`addClass()`) |
 | `Bleet::elastic()` | Elastic | Auto-render from JSON Schema |
 | `Bleet::label()` | Label | Form label |
 
@@ -109,7 +109,7 @@ Static methods on `Bleet` that return attribute arrays for Aurelia 2 custom attr
 | `Bleet::pager()` | Pagination behavior |
 | `Bleet::burger()` | Burger menu toggle |
 | `Bleet::menu()` | Menu behavior |
-| `Bleet::prismjs($language)` | Code block host of the prismjs bridge (`['bleet-prismjs' => $language]`); the view posts `data-prismjs="code"` and `data-prismjs="copy"` |
+| `Bleet::prismjs($language)` | Code block host of the prismjs bridge (`['blak-prismjs' => $language]`); the view posts `data-prismjs="code"` and `data-prismjs="copy"` |
 
 ## Aurelia
 
@@ -217,9 +217,10 @@ interface WidgetInterface
 |------|--------|-------------|
 | `UiColor` | `Primary`, `Secondary`, `Success`, `Danger`, `Warning`, `Info`, `Accent` | UI color palette |
 | `UiLevel` | `Info`, `Success`, `Warning`, `Danger` | Level of a toast (the `UiLevel` of `@blackcube/aurelia-kit`): the Toaster template it is rendered with, and its icon |
-| `UiIcon` | `Info`, `Success`, `Warning`, `Danger` | Mapped Heroicon names |
+| `UiToastIcon` | `Info`, `Success`, `Warning`, `Danger` | Heroicon of a toast (the `UiToastIcon` of `@blackcube/aurelia-kit`): `Toast::icon()`, `AureliaCommunication::toast()`, the Toaster templates |
+| `UiIcon` | `Info`, `Success`, `Warning`, `Danger` | Heroicon of a dialog frame (the `UiIcon` of `@blackcube/aurelia-kit`) |
 | `AjaxifyAction` | `Refresh`, `Run` | Secondary ajaxify action |
-| `DialogAction` | `Keep`, `Close`, `RefreshAndClose` | Primary dialog action |
+| `DialogResponseAction` | `Keep`, `Close`, `RefreshAndClose` | Primary action of a dialog response (the `DialogResponseAction` of `@blackcube/aurelia-kit`) |
 | `DialogType` | `Modal`, `Drawer` | Type of a dialog frame (`Bleet::dialogFrame()`) |
 
 ## Traits

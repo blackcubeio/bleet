@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -17,7 +17,7 @@ use Blackcube\Html\Html;
 /**
  * Trait for the high level Aurelia helpers (overlay, tabs, pager, burger, menu)
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -26,7 +26,7 @@ trait BleetAureliaTrait
     private static bool $overlayRendered = false;
 
     /**
-     * Generates the bleet-overlay backdrop of modals and drawers, hidden until a modal or a drawer opens.
+     * Generates the blak-overlay backdrop of modals and drawers, hidden until a modal or a drawer opens.
      *
      * @param array<string, mixed> $options HTML options
      * @return string
@@ -60,7 +60,7 @@ trait BleetAureliaTrait
         $options['data-overlay-hide'] = 'opacity-0';
 
         $attributes = Aurelia::attributesCustomElement($options);
-        $attributes['bleet-overlay'] = true;
+        $attributes['blak-overlay'] = true;
         $attributes['hidden'] = true;
 
         return Html::tag('div', '', $attributes)->render();
@@ -82,7 +82,7 @@ trait BleetAureliaTrait
      */
     public static function tabs(array|string $options = ''): array
     {
-        return ['bleet-tabs' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
+        return ['blak-tabs' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
@@ -93,7 +93,7 @@ trait BleetAureliaTrait
      */
     public static function pager(array|string $options = ''): array
     {
-        return ['bleet-pager' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
+        return ['blak-pager' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
@@ -104,7 +104,7 @@ trait BleetAureliaTrait
      */
     public static function burger(array|string $options = ''): array
     {
-        return ['bleet-burger' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
+        return ['blak-burger' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
@@ -115,7 +115,7 @@ trait BleetAureliaTrait
      */
     public static function menu(array|string $options = ''): array
     {
-        return ['bleet-menu' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
+        return ['blak-menu' => is_string($options) === true ? $options : Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
@@ -126,6 +126,6 @@ trait BleetAureliaTrait
      */
     public static function prismjs(string $language): array
     {
-        return ['bleet-prismjs' => $language];
+        return ['blak-prismjs' => $language];
     }
 }
