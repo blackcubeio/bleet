@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-22
+
 ### Changed
 
 - The custom elements and attributes the widgets render are the ones of `@blackcube/aurelia-kit` 2.0 and of its

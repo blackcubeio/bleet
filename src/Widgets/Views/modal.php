@@ -6,7 +6,7 @@ declare(strict_types=1);
  * blak-dialog of a modal: its loader slot is the centered card with a spinner,
  * the rest of the dialog comes from the server response.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  *
