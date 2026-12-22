@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -25,7 +25,7 @@ use Blackcube\Html\Html;
  *   Bleet::figure('/path/to/image.jpg', 'Alt text')->caption('Caption')->render();
  *   Bleet::figure('/path/to/image.jpg', 'Alt text')->caption('Titre')->description('Details')->primary()->render();
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */

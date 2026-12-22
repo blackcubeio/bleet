@@ -5,7 +5,7 @@ declare(strict_types=1);
 /**
  * Frame of a drawer answer: the side panel with a fixed header (title, close button) and a scrollable content.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  *
