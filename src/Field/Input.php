@@ -208,7 +208,7 @@ class Input extends BaseInput
 
         $wrapperAttributes = $this->prepareWrapperAttributes();
         Html::addCssClass($wrapperAttributes, $this->overlayWrapperClasses());
-        $wrapperAttributes['bleet-password'] = '';
+        $wrapperAttributes['blak-password'] = '';
 
         return Html::div($content, $wrapperAttributes)->encode(false)->render();
     }

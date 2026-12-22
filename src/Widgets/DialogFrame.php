@@ -21,7 +21,7 @@ use Blackcube\Bleet\Traits\BleetColorTrait;
  * The header (title and close button [data-dialog=close], in the color of the widget; for a modal, the
  * icon of that color) and the content, laid out as a centered card (DialogType::Modal, Bleet::modal())
  * or a side panel (DialogType::Drawer, Bleet::drawer()). It is the content that
- * AureliaCommunication::dialogContent() sends to the bleet-dialog.
+ * AureliaCommunication::dialogContent() sends to the blak-dialog.
  *
  * Usage:
  *   AureliaCommunication::dialogContent(

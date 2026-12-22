@@ -96,11 +96,11 @@ class Drawer extends AbstractWidget
         if ($url !== null) {
             $options['url'] = $url;
         }
-        return ['bleet-modal-trigger' => Aurelia::attributesCustomAttribute($options)];
+        return ['blak-dialog-trigger' => Aurelia::attributesCustomAttribute($options)];
     }
 
     /**
-     * Renders the bleet-dialog of this drawer (once per drawer id), with its loader slot.
+     * Renders the blak-dialog of this drawer (once per drawer id), with its loader slot.
      * The content comes from the server response, the whole HTML of the side panel.
      * The classes (widget ones, class(), addClass(), removeClass()) go to the <dialog>, not to its host.
      */

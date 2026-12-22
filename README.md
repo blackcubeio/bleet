@@ -17,6 +17,9 @@ The Aurelia 2 companion package:
 npm install @blackcube/aurelia-kit
 ```
 
+The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-kit` 2.0 and of its bridges
+(`@blackcube/aurelia-bridge-quill`, `-jsoneditor`, `-prismjs`, `-resumablejs`), registered by the application.
+
 ## Requirements
 
 - Yii (view, widget, router, form-model)
@@ -230,41 +233,41 @@ Interactive components live in `@blackcube/aurelia-kit`. They are driven by the 
 
 | Component | Element | Description |
 |-----------|---------|-------------|
-| Ajaxify | `<bleet-ajaxify>` | AJAX content zone |
-| Drawer | `<bleet-drawer>` | Side panel |
-| Modal | `<bleet-modal>` | Centered dialog |
-| Toaster | `<bleet-toaster>` | Toast container |
-| Toast | `<bleet-toast>` | Toast notification |
+| Ajaxify | `<blak-ajaxify>` | AJAX content zone |
+| Modal, Drawer | `<blak-dialog>` | Centered dialog or side panel, rendered by `Bleet::modal()` and `Bleet::drawer()` |
 
 ### Custom attributes
 
 | Attribute | Description |
 |-----------|-------------|
-| `bleet-ajaxify-trigger` | Triggers AJAX load |
-| `bleet-drawer-trigger` | Opens a drawer |
-| `bleet-modal-trigger` | Opens a modal |
-| `bleet-toaster-trigger` | Triggers a toast |
-| `bleet-alert` | Alert behavior |
-| `bleet-badge` | Badge behavior |
-| `bleet-burger` | Burger menu toggle |
-| `bleet-dropdown` | Dropdown of every select (search, multiple choice and tags on demand) |
-| `bleet-jsoneditor` | JSON field edited with JSONEditor |
-| `bleet-menu` | Menu behavior |
-| `bleet-pager` | Pagination behavior |
-| `bleet-password` | Password visibility toggle |
-| `bleet-profile` | Profile widget behavior |
-| `bleet-tabs` | Tab switching |
-| `bleet-upload` | File upload (Resumable.js) |
+| `blak-ajaxify-trigger` | Triggers AJAX load |
+| `blak-dialog-trigger` | Opens a modal or a drawer |
+| `blak-overlay` | Backdrop of the modals and drawers |
+| `blak-toaster` | Toast container |
+| `blak-toast` | Toast published on page load |
+| `blak-toaster-trigger` | Triggers a toast |
+| `blak-popover` | Popover |
+| `blak-popover-trigger` | Shows a popover |
+| `blak-alert` | Alert behavior |
+| `blak-badge` | Badge behavior |
+| `blak-burger` | Burger menu toggle |
+| `blak-dropdown` | Dropdown of every select (search, multiple choice and tags on demand) |
+| `blak-menu` | Menu behavior |
+| `blak-pager` | Pagination behavior |
+| `blak-password` | Password visibility toggle |
+| `blak-profile` | Profile widget behavior |
+| `blak-tabs` | Tab switching |
 
 ### Bridges
 
-Three attributes come from their own packages and only act on `data-*` targets the PHP side posts:
+Four attributes come from their own packages and only act on `data-*` targets the PHP side posts:
 
 | Attribute | Package | Targets |
 |-----------|---------|---------|
-| `bleet-quilljs` | `@blackcube/aurelia-bridge-quill` | `data-quilljs="value"` (hidden input), `data-quilljs="editor"` — rendered by `Bleet::elastic()` (format `wysiwyg`) |
-| `bleet-jsoneditor` | `@blackcube/aurelia-bridge-jsoneditor` | `data-jsoneditor="value"`, `data-jsoneditor="editor"` — rendered by `Bleet::jsonEditor()` |
-| `bleet-prismjs` | `@blackcube/aurelia-bridge-prismjs` | `data-prismjs="code"`, `data-prismjs="copy"` — written in the view, the host attribute comes from `Bleet::prismjs('php')` |
+| `blak-upload` | `@blackcube/aurelia-bridge-resumablejs` | the drop zone rendered by `Bleet::upload()`, its list and its hidden input |
+| `blak-quilljs` | `@blackcube/aurelia-bridge-quill` | `data-quilljs="value"` (hidden input), `data-quilljs="editor"` — rendered by `Bleet::elastic()` (format `wysiwyg`) |
+| `blak-jsoneditor` | `@blackcube/aurelia-bridge-jsoneditor` | `data-jsoneditor="value"`, `data-jsoneditor="editor"` — rendered by `Bleet::jsonEditor()` |
+| `blak-prismjs` | `@blackcube/aurelia-bridge-prismjs` | `data-prismjs="code"`, `data-prismjs="copy"` — written in the view, the host attribute comes from `Bleet::prismjs('php')` |
 
 ## Let's be honest
 
@@ -284,7 +287,7 @@ Widgets use `FormModelInterface`, `UrlGeneratorInterface`, `Html` from Yii. This
 
 BSD-3-Clause. See [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2026 Blackcube — Philippe Gaultier.
+Copyright (c) 2027 Blackcube — Philippe Gaultier.
 
 ## Author
 

@@ -35,7 +35,7 @@ class BridgeHostCest
         };
         $html = $elastic->wysiwyg();
 
-        $I->assertStringStartsWith('<div bleet-quilljs>', $html);
+        $I->assertStringStartsWith('<div blak-quilljs>', $html);
         $I->assertStringContainsString('name="Form[body]"', $html);
         $I->assertStringContainsString('data-quilljs="value"', $html);
         $I->assertStringContainsString('<div data-quilljs="editor"></div>', $html);
@@ -47,7 +47,7 @@ class BridgeHostCest
 
         $html = Bleet::jsonEditor()->name('Form[schema]')->value('{"type":"object"}')->render();
 
-        $I->assertStringContainsString('bleet-jsoneditor.bind=', $html);
+        $I->assertStringContainsString('blak-jsoneditor.bind=', $html);
         $I->assertStringContainsString('name="Form[schema]"', $html);
         $I->assertStringContainsString('data-jsoneditor="value"', $html);
         $I->assertStringContainsString('<div data-jsoneditor="editor"></div>', $html);
@@ -58,7 +58,7 @@ class BridgeHostCest
         $I->wantTo('get the host attribute of a code block for the prismjs bridge');
 
         $I->assertSame([
-            'bleet-prismjs' => 'php',
+            'blak-prismjs' => 'php',
         ], Bleet::prismjs('php'));
     }
 }

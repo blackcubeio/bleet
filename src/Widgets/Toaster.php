@@ -11,7 +11,7 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Widgets;
 
 use Blackcube\Bleet\Bleet;
-use Blackcube\Bleet\Enums\UiIcon;
+use Blackcube\Bleet\Enums\UiToastIcon;
 use Blackcube\Bleet\Enums\UiLevel;
 use Blackcube\Bleet\Traits\BleetAttributesTrait;
 use Blackcube\Bleet\Traits\BleetColorTrait;
@@ -21,8 +21,8 @@ use Blackcube\Bleet\Traits\BleetColorTrait;
  *
  * Generates the fixed container (top-right) that holds all dynamically created toasts,
  * with one toast template per level (UiLevel, in the color of the same name) and one icon
- * template per icon: the bleet-toaster attribute clones them, it holds no markup of its own.
- * Toasts are added via the bleet-toast (page load) and bleet-toaster-trigger (click)
+ * template per icon: the blak-toaster attribute clones them, it holds no markup of its own.
+ * Toasts are added via the blak-toast (page load) and blak-toaster-trigger (click)
  * attributes, or by publishing on the toaster channel.
  *
  * Usage (once in layout):
@@ -84,7 +84,7 @@ class Toaster extends AbstractWidget
     private function prepareViewParams(): array
     {
         $containerAttributes = $this->prepareTagAttributes([
-            'bleet-toaster' => true,
+            'blak-toaster' => true,
             'popover' => 'manual',
         ], $this->prepareClasses());
 
@@ -108,7 +108,7 @@ class Toaster extends AbstractWidget
         }
 
         $icons = [];
-        foreach (UiIcon::cases() as $icon) {
+        foreach (UiToastIcon::cases() as $icon) {
             $icons[] = $icon->value;
         }
 

@@ -92,13 +92,13 @@ class CompactInput extends Input
 - The factory: `Bleet::input()` builds `new Input()` (`src/Bleet.php:217`); an own field needs its own factory (§5) or the explicit form `CompactInput::widget()->inputData(new FormModelInputData($model, 'q'))->bleetParts()`.
 - `Elastic`: override the `make*()` that should return another field (`src/Field/Elastic.php:39-77`), `makeWysiwyg()` for another editor, `hintClasses()` / `blockClasses()` / `controlClasses()` for the block.
 - The buttons: `Field\AbstractButton::prepareClasses()`, `getColorClasses()`, `getSizeClasses()`, `roundedClass()`, `iconClasses()`, `badgeClasses()`, `renderBeforeText()`, `renderAfterText()` are `protected` (`src/Field/AbstractButton.php:121-501`).
-- The group: `Field\ButtonGroup::itemClasses()`, `getRingColorClass()`, `getHoverColorClass()`, `getTextColorClass()` (`src/Field/ButtonGroup.php:38-113`).
+- The group: `Field\ButtonGroup::itemClasses()`, `getRingColorClass()`, `getHoverColorClass()`, `getTextColorClass()` (`src/Field/ButtonGroup.php:39-114`).
 
 ## 4. Extend a component
 
 - `prepareClasses()` and the `protected` helpers of `BleetColorTrait` are the hooks; the own state of a component is `private` (`src/Widgets/H1.php:40-43`), a subclass works through the setters.
 - The views are resolved in the package (`__DIR__ . '/Views/'`, `src/Widgets/RenderViewTrait.php:34`): an own view means overriding `render()` and including it yourself; `renderView()` is `protected` and takes the view name only.
-- `BleetAttributesTrait::$tagAttributes` is `private`: a subclass reads it with `getTagAttributes()` (`:160`) and builds its element with `prepareTagAttributes()` (`:174`).
+- `BleetAttributesTrait::$tagAttributes` is `private`: a subclass reads it with `getTagAttributes()` (`src/Traits/BleetAttributesTrait.php:160`) and builds its element with `prepareTagAttributes()` (`:174`).
 
 ## 5. Extend the facade
 
@@ -123,4 +123,4 @@ class Bleet extends BlackcubeBleet
 - Nothing is `final`.
 - `private` state everywhere — tags, fields, components: the public and `protected` surface is the contract.
 - `BleetAureliaTrait::$overlayRendered` is `private static` (`src/Traits/BleetAureliaTrait.php:26`): `resetOverlay()` is the only way back (`:72`), for tests.
-- The custom attribute and element names (`bleet-modal-trigger`, `bleet-dropdown`, `bleet-quilljs`…) are the contract with `@blackcube/aurelia-kit`: renaming one on the PHP side breaks the JS side.
+- The custom attribute and element names (`blak-dialog-trigger`, `blak-dropdown`, `blak-quilljs`…) are the contract with `@blackcube/aurelia-kit`: renaming one on the PHP side breaks the JS side.

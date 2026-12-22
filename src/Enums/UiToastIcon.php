@@ -11,15 +11,17 @@ declare(strict_types=1);
 namespace Blackcube\Bleet\Enums;
 
 /**
- * Actions primaires dialog (mutuellement exclusives)
+ * Icon of a toast, the UiToastIcon of @blackcube/aurelia-kit: values are Heroicons names (the icon templates of
+ * the Toaster widget), one per level (Info, Success, Warning, Danger)
  *
  * @copyright 2010-2026 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
-enum DialogAction: string
+enum UiToastIcon: string
 {
-    case Keep = 'keep';
-    case Close = 'close';
-    case RefreshAndClose = 'refreshAndClose';
+    case Info = 'information-circle';
+    case Success = 'check-circle';
+    case Warning = 'exclamation-triangle';
+    case Danger = 'x-circle';
 }

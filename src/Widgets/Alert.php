@@ -166,7 +166,7 @@ class Alert extends AbstractWidget implements WidgetInterface
         $defaults = [];
         if ($this->dismissible === true) {
             $defaults = [
-                'bleet-alert' => '',
+                'blak-alert' => '',
                 'data-alert-show' => 'opacity-100',
                 'data-alert-hide' => 'opacity-0',
             ];

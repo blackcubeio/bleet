@@ -83,11 +83,11 @@ class Elastic extends BaseElastic
     protected function makeWysiwyg(string $id, string $name, string $value, array $meta): string
     {
         $editorAttributes = [
-            'bleet-quilljs' => true,
+            'blak-quilljs' => true,
         ];
         if (empty($meta['options']) === false) {
             $editorAttributes = [
-                'bleet-quilljs.bind' => Json::encode($meta['options']),
+                'blak-quilljs.bind' => Json::encode($meta['options']),
             ];
         }
 

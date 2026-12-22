@@ -161,7 +161,7 @@ class Ajaxify
             $value = Aurelia::attributesCustomAttribute($options);
         }
 
-        return ['bleet-ajaxify-trigger' => $value];
+        return ['blak-ajaxify-trigger' => $value];
     }
 
     /**
@@ -177,7 +177,7 @@ class Ajaxify
             $attributes['url'] = $this->url;
         }
 
-        return Html::openTag('bleet-ajaxify', $attributes);
+        return Html::openTag('blak-ajaxify', $attributes);
     }
 
     /**
@@ -185,6 +185,6 @@ class Ajaxify
      */
     public function close(): string
     {
-        return Html::closeTag('bleet-ajaxify');
+        return Html::closeTag('blak-ajaxify');
     }
 }

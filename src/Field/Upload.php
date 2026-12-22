@@ -190,7 +190,7 @@ class Upload extends BaseUpload
 
         $containerAttributes = [
             'class' => implode(' ', $this->prepareClasses()),
-            'bleet-upload' => Aurelia::attributesCustomAttribute($this->buildAureliaOptions($id)),
+            'blak-upload' => Aurelia::attributesCustomAttribute($this->buildAureliaOptions($id)),
         ];
         if ($id !== null) {
             $containerAttributes['id'] = $id . '-container';
@@ -229,7 +229,7 @@ class Upload extends BaseUpload
     }
 
     /**
-     * Builds the options for the bleet-upload Aurelia attribute; the id of the field is the one a
+     * Builds the options for the blak-upload Aurelia attribute; the id of the field is the one a
      * UploadAction.Reset targets
      * @return array<string, mixed>
      */
