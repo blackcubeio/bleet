@@ -12,6 +12,9 @@ composer require blackcube/bleet
 npm install @blackcube/aurelia-kit
 ```
 
+The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-kit` 1.0 and of its bridges
+(`@blackcube/aurelia-bridge-quill`, `-jsoneditor`, `-prismjs`, `-resumablejs`), registered by the application.
+
 ## Requirements
 
 - PHP 8.2+

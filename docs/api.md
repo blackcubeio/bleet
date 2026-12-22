@@ -41,7 +41,7 @@ Bleet::button('Save')->primary()->sm()->render();
 | `Bleet::radioList()` | RadioList | Radio group |
 | `Bleet::toggle()` | Toggle | Toggle switch |
 | `Bleet::upload()` | Upload | File upload (Resumable.js) |
-| `Bleet::jsonEditor()` | JsonEditor | JSON field edited with JSONEditor (`bleet-jsoneditor`): `language()`, `disabled()`; the application styles target a class of the wrapper (`addClass()`) |
+| `Bleet::jsonEditor()` | JsonEditor | JSON field edited with JSONEditor (`blak-jsoneditor`): `language()`, `disabled()`; the application styles target a class of the wrapper (`addClass()`) |
 | `Bleet::elastic()` | Elastic | Auto-render from JSON Schema |
 | `Bleet::label()` | Label | Form label |
 
@@ -109,7 +109,7 @@ Static methods on `Bleet` that return attribute arrays for Aurelia 2 custom attr
 | `Bleet::pager()` | Pagination behavior |
 | `Bleet::burger()` | Burger menu toggle |
 | `Bleet::menu()` | Menu behavior |
-| `Bleet::prismjs($language)` | Code block host of the prismjs bridge (`['bleet-prismjs' => $language]`); the view posts `data-prismjs="code"` and `data-prismjs="copy"` |
+| `Bleet::prismjs($language)` | Code block host of the prismjs bridge (`['blak-prismjs' => $language]`); the view posts `data-prismjs="code"` and `data-prismjs="copy"` |
 
 ## Aurelia
 

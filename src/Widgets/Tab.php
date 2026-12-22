@@ -103,7 +103,7 @@ class Tab extends AbstractWidget
 
     private function prepareViewParams(): array
     {
-        $containerAttributes = $this->prepareTagAttributes(['bleet-tabs' => '']);
+        $containerAttributes = $this->prepareTagAttributes(['blak-tabs' => '']);
 
         return [
             'panels' => $this->panels,
@@ -160,7 +160,7 @@ class Tab extends AbstractWidget
 
     /**
      * The mobile tab chooser, a Bleet dropdown whose native select carries
-     * [data-tabs=select] for the bleet-tabs attribute.
+     * [data-tabs=select] for the blak-tabs attribute.
      */
     private function renderMobileSelect(): string
     {

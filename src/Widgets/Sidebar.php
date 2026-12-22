@@ -147,7 +147,7 @@ class Sidebar extends AbstractWidget
         }
 
         $containerAttributes = $this->prepareTagAttributes([
-            'bleet-menu' => '',
+            'blak-menu' => '',
             'data-menu-show' => 'translate-x-0',
             'data-menu-hide' => '-translate-x-full',
         ], $this->prepareClasses());

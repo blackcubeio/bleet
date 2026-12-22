@@ -173,17 +173,17 @@ class Toast extends AbstractWidget
      */
     public function trigger(): array
     {
-        return ['bleet-toaster-trigger' => Aurelia::attributesCustomAttribute($this->asArray())];
+        return ['blak-toaster-trigger' => Aurelia::attributesCustomAttribute($this->asArray())];
     }
 
     /**
-     * Render invisible element (the bleet-toast attribute publishes the toast on page load)
+     * Render invisible element (the blak-toast attribute publishes the toast on page load)
      */
     public function render(): string
     {
         return Html::tag('div', '', $this->prepareTagAttributes([
             'hidden' => true,
-            'bleet-toast' => Aurelia::attributesCustomAttribute($this->asArray()),
+            'blak-toast' => Aurelia::attributesCustomAttribute($this->asArray()),
         ]))->render();
     }
 

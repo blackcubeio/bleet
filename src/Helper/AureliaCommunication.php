@@ -30,7 +30,7 @@ class AureliaCommunication
     public const DIALOG = 'dialog';
 
     /**
-     * A toast of the bleet-toaster: its level picks the template the Toaster widget renders for it, and its icon.
+     * A toast of the blak-toaster: its level picks the template the Toaster widget renders for it, and its icon.
      */
     public static function toast(string $title = '', string $content = '', UiLevel $level = UiLevel::Info, int $duration = 5000): array
     {
@@ -82,7 +82,7 @@ class AureliaCommunication
     }
 
     /**
-     * Response of a bleet-dialog (modal, drawer): $content is the whole HTML of the dialog.
+     * Response of a blak-dialog (modal, drawer): $content is the whole HTML of the dialog.
      */
     public static function dialogContent(string $content): array
     {

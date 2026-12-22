@@ -139,7 +139,7 @@ class Badge extends AbstractWidget
         $attributes = $this->prepareTagAttributes([], $this->prepareClasses());
 
         if ($this->removable === true) {
-            $attributes = array_merge($attributes, ['bleet-badge' => $attributes['id'] ?? '']);
+            $attributes = array_merge($attributes, ['blak-badge' => $attributes['id'] ?? '']);
         }
 
         return Html::tag('span', $innerHtml, $attributes)->encode(false)->render();

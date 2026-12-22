@@ -18,7 +18,7 @@ use Blackcube\BridgeForm\Field\Select as BaseSelect;
 use Blackcube\Html\Html;
 
 /**
- * The Bleet dropdown: the native select stays the value holder, the bleet-dropdown
+ * The Bleet dropdown: the native select stays the value holder, the blak-dropdown
  * attribute draws its button and its panel, with a search, a multiple choice or
  * tags when they are enabled.
  *
@@ -132,7 +132,7 @@ class Select extends BaseSelect
         $selected = $this->getValue();
 
         $containerAttributes = $this->prepareWrapperAttributes();
-        $containerAttributes['bleet-dropdown'] = '';
+        $containerAttributes['blak-dropdown'] = '';
         Html::addCssClass($containerAttributes, ['relative']);
 
         if ($this->multiple === true) {

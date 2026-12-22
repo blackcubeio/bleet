@@ -35,7 +35,7 @@ use Blackcube\Html\Html;
 
 $containerAttrs = $containerAttributes;
 $containerAttrs['class'] = trim(($containerAttrs['class'] ?? '') . ' relative');
-$containerAttrs['bleet-profile'] = '';
+$containerAttrs['blak-profile'] = '';
 
 ?>
 <?php echo Html::openTag('div', $containerAttrs); ?>

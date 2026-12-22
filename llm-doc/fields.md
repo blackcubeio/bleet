@@ -16,13 +16,13 @@ The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`)
 
 | Factory | Field | Base (`Blackcube\BridgeForm\Field`) | Bleet adds |
 |---|---|---|---|
-| `input($model, $property)` | `Field\Input` | `Input` | `icon($name\|Svg)` (right), `iconLeft()`, `showable()` (the password eye, `bleet-password`, `:194-282`); the error look with the `exclamation-circle` icon (`:147-158`); the floating label classes (`:496-567`); `prepareClasses()` = `block w-full rounded-md bg-white px-3 py-1.5 text-base sm:text-sm/6 outline-1 -outline-offset-1 focus:outline-2 focus:-outline-offset-2` + `inputColorClasses()` (`src/Field/Input.php:473-490`) |
+| `input($model, $property)` | `Field\Input` | `Input` | `icon($name\|Svg)` (right), `iconLeft()`, `showable()` (the password eye, `blak-password`, `:194-282`); the error look with the `exclamation-circle` icon (`:147-158`); the floating label classes (`:496-567`); `prepareClasses()` = `block w-full rounded-md bg-white px-3 py-1.5 text-base sm:text-sm/6 outline-1 -outline-offset-1 focus:outline-2 focus:-outline-offset-2` + `inputColorClasses()` (`src/Field/Input.php:473-490`) |
 | `textarea()` | `Field\Textarea` | `Textarea` | the same classes on the textarea |
-| `select()` | `Field\Select` | `Select` | always the dropdown (`bleet-dropdown`, view `dropdown.php`): `searchable()`, `multiple()`, `withTags()` (`CHANGELOG.md`, `README.md:160`) |
+| `select()` | `Field\Select` | `Select` | always the dropdown (`blak-dropdown`, view `dropdown.php`): `searchable()`, `multiple()`, `withTags()` (`CHANGELOG.md`, `README.md:160`) |
 | `checkbox()`, `radio()` | `Field\Checkbox`, `Field\Radio` | `Checkbox`, `Radio` | the coloured control |
 | `checkboxList()`, `radioList()` | `Field\CheckboxList`, `Field\RadioList` | `CheckboxList`, `RadioList` | `space-y-2` between the items |
 | `toggle()`, `toggleList()` | `Field\Toggle`, `Field\ToggleList` | `Toggle`, `ToggleList` | the switch look |
-| `upload()` | `Field\Upload` | `Upload` | the drop zone (view `upload.php`, `bleet-upload`); the endpoints `endpoint()`, `previewEndpoint()`, `deleteEndpoint()` and the texts `dropzoneText()`, `browseSeparator()`, `browseLabel()` come from bridge-form (`src/Bleet.php:319-335`) |
+| `upload()` | `Field\Upload` | `Upload` | the drop zone (view `upload.php`, `blak-upload`); the endpoints `endpoint()`, `previewEndpoint()`, `deleteEndpoint()` and the texts `dropzoneText()`, `browseSeparator()`, `browseLabel()` come from bridge-form (`src/Bleet.php:319-335`) |
 | `label($content, $model, $property)` | `Field\Label` | `Label` | `block text-sm/6 font-medium text-{color}-900`, required mark `text-{color}-500` (`src/Field/Label.php:52-68`) |
 | `elastic($model, $property, $options)` | `Field\Elastic` | `Elastic` | §4 |
 
@@ -41,7 +41,7 @@ The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`)
 
 `Field\Elastic` extends `BridgeForm\Field\Elastic`, the schema-driven field (`blackcube/bridge-form`, `llm-doc/elastic.md`); the dispatch stays there, Bleet only says which field each `make*()` returns — the Bleet one, `->secondary()` (`src/Field/Elastic.php:39-77`) — and:
 
-- `makeWysiwyg($id, $name, $value, $meta)` (`:83-105`): a `div` carrying `bleet-quilljs` (or `bleet-quilljs.bind` with the JSON of `$meta['options']`), the hidden input with the value (`data-quilljs="value"`), an empty `div` the editor mounts on (`data-quilljs="editor"`) — the two targets the quill bridge selects.
+- `makeWysiwyg($id, $name, $value, $meta)` (`:83-105`): a `div` carrying `blak-quilljs` (or `blak-quilljs.bind` with the JSON of `$meta['options']`), the hidden input with the value (`data-quilljs="value"`), an empty `div` the editor mounts on (`data-quilljs="editor"`) — the two targets the quill bridge selects.
 - `hintClasses()` = `mt-2 text-sm text-secondary-500`, `blockClasses()` = `mb-4`, `controlClasses()` = `mt-2` (`:107-130`).
 
 Usage: `Bleet::elastic($model, 'content', $elasticOptions)->render()` (`src/Bleet.php:367-370`).
