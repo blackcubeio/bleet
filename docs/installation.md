@@ -19,8 +19,8 @@ The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-k
 
 - PHP 8.2+
 - `blackcube/bridge-form ^2.0`
-- `blackcube/bridge-form-model ^1.0`
-- `blackcube/html ^1.0`
+- `blackcube/bridge-form-model ^2.0`
+- `blackcube/html ^2.0`
 - `blackcube/icons ^2.0`
 - `psr/http-message ^2.0`
 - `yiisoft/aliases ^3.1`
