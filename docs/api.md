@@ -113,7 +113,7 @@ Static methods on `Bleet` for Aurelia 2 custom attributes: `overlay()` returns t
 
 ## Aurelia
 
-Helper for generating Aurelia 2 attribute strings.
+`Blackcube\Html\Aurelia` (`blackcube/html`): helper for generating Aurelia 2 attribute strings.
 
 | Method | Returns | Description |
 |--------|---------|-------------|
@@ -238,7 +238,7 @@ HTML attribute management for a wrapper element, used by no class of the package
 Styling shared by every Bleet field: the color setters and the classes of the
 three parts of the block — label, hint, error.
 
-Model binding is no longer done here: fields extend
+Model binding is not done here: fields extend
 [blackcube/bridge-form](https://github.com/blackcubeio/bridge-form), which reads the
 model through `yiisoft/form`. Pass the model to the factory:
 
@@ -250,7 +250,7 @@ Bleet::input($model, 'email')->render();
 
 Normalized color CSS class generation. Provides `protected` methods for text, border, focus ring, background, and icon container color classes.
 
-Auto-switches to `danger` color when the model has validation errors.
+Switches to `danger` only when the class defines a `hasErrors()` method that answers `true`; no field of the package defines one. The error look of `Field\Input` comes from its `renderWithError()`, with fixed `danger` classes.
 
 ### BleetFieldDataTrait
 

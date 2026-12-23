@@ -70,7 +70,7 @@ from the group, the tint stays that of each button.
 | part | classes |
 |---|---|
 | container | `isolate inline-flex rounded-md shadow-xs` |
-| each button | `relative inline-flex items-center bg-white px-2 py-2 inset-ring-1 focus:z-10` |
+| each button | `relative inline-flex items-center bg-white px-2 py-2 inset-ring-1 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 focus:z-10` |
 | ring and hover | `inset-ring-<group color>-300` · `hover:bg-<group color>-50` |
 | content | `text-<button color>-600` |
 | position | `rounded-l-md` on the first, `-ml-px` on the following, `rounded-r-md` on the last |
