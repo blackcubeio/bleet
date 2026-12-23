@@ -22,10 +22,12 @@ The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-k
 
 ## Requirements
 
-- Yii (view, widget, router, form-model)
-- [blackcube/html](https://github.com/blackcubeio/html) — the tags, extensible
-- [blackcube/bridge-form](https://github.com/blackcubeio/bridge-form) — the form fields, without styling
-- [blackcube/icons](https://github.com/blackcubeio/icons) — Heroicons and the SVG renderer
+- PHP ^8.2
+- Yii (widget, router, form-model)
+- [blackcube/html](https://github.com/blackcubeio/html) ^2.0 — the tags, extensible
+- [blackcube/bridge-form](https://github.com/blackcubeio/bridge-form) ^2.0 — the form fields, without styling
+- [blackcube/bridge-form-model](https://github.com/blackcubeio/bridge-form-model) ^2.0 — the bridged `FormModel` of the fields
+- [blackcube/icons](https://github.com/blackcubeio/icons) ^2.0 — Heroicons and the SVG renderer
 - Aurelia 2 (for interactive components: modal, drawer, ajaxify, toaster, upload, quill)
 
 ## Where the fields come from
@@ -281,7 +283,13 @@ Modals, drawers, toasts, uploads, rich text — all need the Aurelia 2 companion
 
 **Tight coupling with Yii.**
 
-Widgets use `FormModelInterface`, `UrlGeneratorInterface`, `Html` from Yii. This is not framework-agnostic.
+Widgets use `FormModelInterface`, `UrlGeneratorInterface` from Yii and `Blackcube\Html\Html` from `blackcube/html`. This is not framework-agnostic.
+
+## Related packages
+
+| Package | |
+|---|---|
+| [`@blackcube/aurelia-kit`](https://www.npmjs.com/package/@blackcube/aurelia-kit) ([GitHub](https://github.com/blackcubeio/aurelia-kit)) | the client side, Aurelia 2: the `blak-*` elements and attributes that read the markup of the widgets |
 
 ## License
 

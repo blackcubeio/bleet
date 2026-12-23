@@ -8,7 +8,7 @@ The components: a `Yiisoft\Widget\Widget` that renders a block of HTML — a hea
 
 ## 2. Attributes on the main element — `BleetAttributesTrait`
 
-`src/Traits/BleetAttributesTrait.php`: the `Blackcube\Html\Tag\Base\Tag` API on the component — `attribute()`, `attributes()` (replace), `addAttributes()`, `unionAttributes()`, `id()`, `addClass()`, `class()`, `removeClass()`, `addStyle()`, `removeStyle()` (`:55-155`). The component builds its element with `prepareTagAttributes($defaults, $defaultClasses)` (`:174-193`): the caller attributes win over the defaults, `null` removes one, the classes follow the class rule in `prepareTagClasses()` (`:203-222`). Measured: `tests/Model/BleetAttributesCest.php`.
+`src/Traits/BleetAttributesTrait.php`: the `Blackcube\Html\Tag\Base\Tag` API on the component — `attribute()`, `attributes()` (replace), `addAttributes()`, `unionAttributes()`, `id()`, `addClass()`, `class()`, `addStyle()`, `removeStyle()`, plus its own `removeClass()` (`:127`), which `Tag` does not declare (`:55-155`). The component builds its element with `prepareTagAttributes($defaults, $defaultClasses)` (`:174-193`): the caller attributes win over the defaults, `null` removes one, the classes follow the class rule in `prepareTagClasses()` (`:203-222`). Measured: `tests/Model/BleetAttributesCest.php`.
 
 `BleetFieldDataTrait::fieldData(['key' => 'v'])` renders `data-key="v"` on the element (`src/Traits/BleetFieldDataTrait.php:30-48`); `Widgets\Button` uses it (`src/Widgets/Button.php:206`).
 

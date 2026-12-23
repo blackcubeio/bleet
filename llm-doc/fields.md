@@ -7,10 +7,10 @@ The form fields: a `Blackcube\BridgeForm\Field\*` field plus the Bleet look. The
 | Trait | Gives | Source |
 |---|---|---|
 | `BleetFieldTrait` | colour `secondary` by default (`:35`), validated `color()` (`:37-49`), the shortcuts; `bleetParts()` — `fieldParts()` of bridge-form, then the classes of the label, hint and error (`LABEL_CLASS`, `HINT_CLASS`, `ERROR_CLASS`, `:30-32`) and the `mt-2` input container (`:95-103`); `beforeRender()` drops `mt-2` when the label is hidden, so the control lines up with the buttons next to it (`:109-115`) | `src/Traits/BleetFieldTrait.php` |
-| `BleetColorTrait` | the shade helpers by role: `textColorClass()` (700), `textStrongColorClass()` (900), `textMutedColorClass()` (500), `borderColorClass()` (300), `bgColorClass()` (600), `bgLightColorClass()` (50), `bgStrongColorClass()` (700), `outlineColorClass()` (300), `focusOutlineColorClass()` (600), `placeholderColorClass()` (400), `focusRingClasses()`, `inputColorClasses()`, `buttonColorClasses()`, `linkColorClasses()`…; all through `getEffectiveColor()` — `danger` when the field `hasErrors()` (`:35-42`) | `src/Traits/BleetColorTrait.php` |
+| `BleetColorTrait` | the shade helpers by role: `textColorClass()` (700), `textStrongColorClass()` (900), `textMutedColorClass()` (500), `borderColorClass()` (300), `bgColorClass()` (600), `bgLightColorClass()` (50), `bgStrongColorClass()` (700), `outlineColorClass()` (300), `focusOutlineColorClass()` (600), `placeholderColorClass()` (400), `focusRingClasses()`, `inputColorClasses()`, `buttonColorClasses()`, `linkColorClasses()`…; all through `getEffectiveColor()` — `danger` only when the class defines a `hasErrors()` method that answers `true`, which no field of the package does (`:35-42`) | `src/Traits/BleetColorTrait.php` |
 | `BleetItemListTrait` | `listClasses()` = `space-y-2` for `RadioList`, `CheckboxList` | `src/Traits/BleetItemListTrait.php:25` |
 
-The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`): `X::widget()` (or `new X()`), `inputData(new FormModelInputData($model, $property))` when a model and a property are given, then `bleetParts()`. Without a model: `Bleet::input()->name('q')`.
+The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`): `X::widget()` (or `new X()`), `inputData(new FormModelInputData($model, $property))` when a model and a property are given, then `bleetParts()`. Without a model: `Bleet::input()->name('q')`. Except `Bleet::radio()`: a bare `new Radio()` (`src/Bleet.php:285-287`), no model, no `bleetParts()` — `Field\Radio` has no `BleetFieldTrait`.
 
 ## 2. The fields
 
@@ -22,7 +22,7 @@ The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`)
 | `checkbox()`, `radio()` | `Field\Checkbox`, `Field\Radio` | `Checkbox`, `Radio` | the coloured control |
 | `checkboxList()`, `radioList()` | `Field\CheckboxList`, `Field\RadioList` | `CheckboxList`, `RadioList` | `space-y-2` between the items |
 | `toggle()`, `toggleList()` | `Field\Toggle`, `Field\ToggleList` | `Toggle`, `ToggleList` | the switch look |
-| `upload()` | `Field\Upload` | `Upload` | the drop zone (view `upload.php`, `blak-upload`); the endpoints `endpoint()`, `previewEndpoint()`, `deleteEndpoint()` and the texts `dropzoneText()`, `browseSeparator()`, `browseLabel()` come from bridge-form (`src/Bleet.php:319-335`) |
+| `upload()` | `Field\Upload` | `Upload` | the drop zone (view `upload.php`, `blak-upload`); the endpoints `endpoint()`, `previewEndpoint()`, `deleteEndpoint()` and the texts `dropzoneText()`, `browseSeparator()`, `browseLabel()` are declared by `Field\Upload` (`src/Field/Upload.php:56-127`); `accept()`, `multiple()` come from bridge-form |
 | `label($content, $model, $property)` | `Field\Label` | `Label` | `block text-sm/6 font-medium text-{color}-900`, required mark `text-{color}-500` (`src/Field/Label.php:52-68`) |
 | `elastic($model, $property, $options)` | `Field\Elastic` | `Elastic` | §4 |
 

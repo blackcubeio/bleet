@@ -59,7 +59,7 @@ In error, the input moves into a grid (`grid grid-cols-1`) and carries
 
 Sizes follow the *Buttons* block of Tailwind Plus: `xs` is
 `px-2 py-1 text-xs`, `sm` is `px-2 py-1 text-sm`, `md` is
-`px-2.5 py-1.5 text-sm`, `lg` is `px-3 py-2 text-sm`, `xl` is
+`px-3 py-1.5 text-sm/6`, `lg` is `px-3 py-2 text-sm`, `xl` is
 `px-3.5 py-2.5 text-sm`.
 
 ## Button group
@@ -70,7 +70,7 @@ from the group, the tint stays that of each button.
 | part | classes |
 |---|---|
 | container | `isolate inline-flex rounded-md shadow-xs` |
-| each button | `relative inline-flex items-center bg-white px-2 py-2 inset-ring-1 focus:z-10` |
+| each button | `relative inline-flex items-center bg-white px-2 py-2 inset-ring-1 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 focus:z-10` |
 | ring and hover | `inset-ring-<group color>-300` · `hover:bg-<group color>-50` |
 | content | `text-<button color>-600` |
 | position | `rounded-l-md` on the first, `-ml-px` on the following, `rounded-r-md` on the last |

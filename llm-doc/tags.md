@@ -10,7 +10,7 @@ The semantic tags: a `Blackcube\Html\Tag\*` tag plus the Bleet classes. No wrapp
 | `BleetColorSizeTrait` | `?string $color`, `?string $size`; `getColor()` / `getSize()` fall back on `defaultColor()` / `defaultSize()` (`:28-36`, `:127-138`); validated `color()` / `size()`; the shortcuts `primary()`…`accent()`, `xs()`…`xl()` | `src/Traits/BleetColorSizeTrait.php` |
 | `BleetListTrait` | `items(BaseLi ...)` keeps its own `$listItems` on top of the parent (`:35-40`), `addItem()` (`:42-48`), `generateContent()` gives the list colour to every `Li` without one (`:53-65`), `prepareClasses()` (`:70-89`), abstract `listStyleClass()` (`:94`) | `src/Traits/BleetListTrait.php` |
 
-`prepareAttributes()` is the yiisoft hook called right before the attributes are rendered (`blackcube/html`, `src/Tag/Base/Tag.php:177`): the Bleet classes are computed at render time, from the final state of the tag, and keep the position of a `class` attribute set earlier — measured: `<p data-role="intro" class="text-base text-secondary-700">x</p>` (`tests/Model/TagCest.php:43`).
+`prepareAttributes()` is the yiisoft hook called right before the attributes are rendered (`blackcube/html`, `src/Tag/Base/Tag.php:175`, called at `:171`): the Bleet classes are computed at render time, from the final state of the tag, and keep the position of a `class` attribute set earlier — measured: `<p data-role="intro" class="text-base text-secondary-700">x</p>` (`tests/Model/TagCest.php:43`).
 
 ## 2. Tags and factories
 
