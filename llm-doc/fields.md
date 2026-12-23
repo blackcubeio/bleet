@@ -10,7 +10,7 @@ The form fields: a `Blackcube\BridgeForm\Field\*` field plus the Bleet look. The
 | `BleetColorTrait` | the shade helpers by role: `textColorClass()` (700), `textStrongColorClass()` (900), `textMutedColorClass()` (500), `borderColorClass()` (300), `bgColorClass()` (600), `bgLightColorClass()` (50), `bgStrongColorClass()` (700), `outlineColorClass()` (300), `focusOutlineColorClass()` (600), `placeholderColorClass()` (400), `focusRingClasses()`, `inputColorClasses()`, `buttonColorClasses()`, `linkColorClasses()`…; all through `getEffectiveColor()` — `danger` when the field `hasErrors()` (`:35-42`) | `src/Traits/BleetColorTrait.php` |
 | `BleetItemListTrait` | `listClasses()` = `space-y-2` for `RadioList`, `CheckboxList` | `src/Traits/BleetItemListTrait.php:25` |
 
-The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`): `X::widget()` (or `new X()`), `inputData(new FormModelInputData($model, $property))` when a model and a property are given, then `bleetParts()`. Without a model: `Bleet::input()->name('q')`.
+The facade builds every field the same way (`src/Bleet.php:215-346`, `:922-931`): `X::widget()` (or `new X()`), `inputData(new FormModelInputData($model, $property))` when a model and a property are given, then `bleetParts()`. Without a model: `Bleet::input()->name('q')`. Except `Bleet::radio()`: a bare `new Radio()` (`src/Bleet.php:285-287`), no model, no `bleetParts()` — `Field\Radio` has no `BleetFieldTrait`.
 
 ## 2. The fields
 

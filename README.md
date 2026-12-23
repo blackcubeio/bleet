@@ -22,7 +22,7 @@ The widgets render the `blak-*` elements and attributes of `@blackcube/aurelia-k
 
 ## Requirements
 
-- Yii (view, widget, router, form-model)
+- Yii (widget, router, form-model)
 - [blackcube/html](https://github.com/blackcubeio/html) — the tags, extensible
 - [blackcube/bridge-form](https://github.com/blackcubeio/bridge-form) — the form fields, without styling
 - [blackcube/icons](https://github.com/blackcubeio/icons) — Heroicons and the SVG renderer
@@ -281,7 +281,7 @@ Modals, drawers, toasts, uploads, rich text — all need the Aurelia 2 companion
 
 **Tight coupling with Yii.**
 
-Widgets use `FormModelInterface`, `UrlGeneratorInterface`, `Html` from Yii. This is not framework-agnostic.
+Widgets use `FormModelInterface`, `UrlGeneratorInterface` from Yii and `Blackcube\Html\Html` from `blackcube/html`. This is not framework-agnostic.
 
 ## License
 
